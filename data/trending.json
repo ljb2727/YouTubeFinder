@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updatedAt": "2026-12-09T12:48:25.065Z",
+    "updatedAt": "2026-12-10T04:10:23.176Z",
     "keywords": [
-      "가족갈등",
-      "사연",
-      "막장드라마",
-      "시니어드라마"
+      "숏드라마",
+      "실화사연",
+      "인생사연",
+      "반전사연"
     ]
   },
   "videos": [
@@ -18,11 +18,11 @@
       "channelTitle": "애플스무비",
       "channelId": "UCztrG8O0KUu599xa2qVS1VQ",
       "publishedAt": "2026-11-19T10:00:37Z",
-      "viewCount": 5498844,
+      "viewCount": 5551178,
       "durationSec": 113,
-      "subCount": 2560,
-      "ratio": 214798.59375,
-      "viewsPerHour": 11390,
+      "subCount": 2600,
+      "ratio": 213506.84615384616,
+      "viewsPerHour": 11143,
       "hiddenSubs": false
     },
     {
@@ -34,11 +34,11 @@
       "channelTitle": "1%라이프",
       "channelId": "UCUWOW-bvTqwmcve_WIKlK1Q",
       "publishedAt": "2026-11-30T01:45:16Z",
-      "viewCount": 3247372,
+      "viewCount": 3253202,
       "durationSec": 68,
-      "subCount": 2530,
-      "ratio": 128354.62450592886,
-      "viewsPerHour": 14302,
+      "subCount": 2560,
+      "ratio": 127078.203125,
+      "viewsPerHour": 13420,
       "hiddenSubs": false
     },
     {
@@ -50,11 +50,11 @@
       "channelTitle": "사람사는 이야기들",
       "channelId": "UCIXKEYXxUww73rdhBu9bzNw",
       "publishedAt": "2026-11-28T15:45:10Z",
-      "viewCount": 2785314,
+      "viewCount": 2857030,
       "durationSec": 141,
-      "subCount": 2590,
-      "ratio": 107541.08108108108,
-      "viewsPerHour": 10669,
+      "subCount": 2630,
+      "ratio": 108632.31939163497,
+      "viewsPerHour": 10336,
       "hiddenSubs": false
     },
     {
@@ -66,11 +66,11 @@
       "channelTitle": "담백썰",
       "channelId": "UCzX8aN1zL1McgB8uUWfEzAQ",
       "publishedAt": "2026-11-20T06:00:35Z",
-      "viewCount": 460852,
+      "viewCount": 461316,
       "durationSec": 62,
-      "subCount": 827,
-      "ratio": 55725.75574365176,
-      "viewsPerHour": 996,
+      "subCount": 839,
+      "ratio": 54984.028605482716,
+      "viewsPerHour": 965,
       "hiddenSubs": false
     },
     {
@@ -82,11 +82,11 @@
       "channelTitle": "Ficgom AI Studio",
       "channelId": "UCRoDWNM6danPpTbp3W2tFgw",
       "publishedAt": "2026-11-22T15:34:17Z",
-      "viewCount": 2014475,
+      "viewCount": 2026177,
       "durationSec": 132,
-      "subCount": 4920,
-      "ratio": 40944.61382113821,
-      "viewsPerHour": 4971,
+      "subCount": 4940,
+      "ratio": 41015.72874493927,
+      "viewsPerHour": 4817,
       "hiddenSubs": false
     },
     {
@@ -98,11 +98,11 @@
       "channelTitle": "지은이의 창작드라마",
       "channelId": "UCf2kr_kdHTUC5ErikNzquWA",
       "publishedAt": "2026-11-30T10:05:20Z",
-      "viewCount": 363773,
+      "viewCount": 367595,
       "durationSec": 170,
-      "subCount": 1300,
-      "ratio": 27982.53846153846,
-      "viewsPerHour": 1663,
+      "subCount": 1310,
+      "ratio": 28060.687022900765,
+      "viewsPerHour": 1570,
       "hiddenSubs": false
     },
     {
@@ -114,11 +114,11 @@
       "channelTitle": "시니어 라이프톡",
       "channelId": "UCzlSWQVIQzXC8iJa7ZJgtCQ",
       "publishedAt": "2026-11-26T02:34:20Z",
-      "viewCount": 1604554,
+      "viewCount": 1625013,
       "durationSec": 180,
-      "subCount": 6530,
-      "ratio": 24572.036753445635,
-      "viewsPerHour": 4979,
+      "subCount": 6600,
+      "ratio": 24621.409090909092,
+      "viewsPerHour": 4813,
       "hiddenSubs": false
     },
     {
@@ -130,11 +130,11 @@
       "channelTitle": "텐션업레이더",
       "channelId": "UCv6EGSP7cSnOLfxR36pg53g",
       "publishedAt": "2026-11-28T05:30:18Z",
-      "viewCount": 2063992,
+      "viewCount": 2084887,
       "durationSec": 152,
-      "subCount": 8750,
-      "ratio": 23588.48,
-      "viewsPerHour": 7608,
+      "subCount": 9010,
+      "ratio": 23139.700332963374,
+      "viewsPerHour": 7273,
       "hiddenSubs": false
     },
     {
@@ -146,27 +146,11 @@
       "channelTitle": "텐션업레이더",
       "channelId": "UCv6EGSP7cSnOLfxR36pg53g",
       "publishedAt": "2026-11-26T22:00:15Z",
-      "viewCount": 2003974,
+      "viewCount": 2042208,
       "durationSec": 155,
-      "subCount": 8750,
-      "ratio": 22902.56,
-      "viewsPerHour": 6618,
-      "hiddenSubs": false
-    },
-    {
-      "id": {
-        "videoId": "nMqh1FybNn8"
-      },
-      "title": "시어머니한테 진짜 딸처럼 해본다면?",
-      "thumbnail": "https://i.ytimg.com/vi/nMqh1FybNn8/mqdefault.jpg",
-      "channelTitle": "텐션업레이더",
-      "channelId": "UCv6EGSP7cSnOLfxR36pg53g",
-      "publishedAt": "2026-11-27T10:00:16Z",
-      "viewCount": 1711476,
-      "durationSec": 151,
-      "subCount": 8750,
-      "ratio": 19559.725714285712,
-      "viewsPerHour": 5885,
+      "subCount": 9010,
+      "ratio": 22666.015538290787,
+      "viewsPerHour": 6419,
       "hiddenSubs": false
     },
     {
@@ -178,11 +162,27 @@
       "channelTitle": "한뼘 극장",
       "channelId": "UCdLQuH1SP7SnF8hEW8k6ouA",
       "publishedAt": "2026-11-30T10:56:37Z",
-      "viewCount": 298849,
+      "viewCount": 300040,
       "durationSec": 166,
       "subCount": 1540,
-      "ratio": 19405.77922077922,
-      "viewsPerHour": 1372,
+      "ratio": 19483.116883116883,
+      "viewsPerHour": 1286,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "nMqh1FybNn8"
+      },
+      "title": "시어머니한테 진짜 딸처럼 해본다면?",
+      "thumbnail": "https://i.ytimg.com/vi/nMqh1FybNn8/mqdefault.jpg",
+      "channelTitle": "텐션업레이더",
+      "channelId": "UCv6EGSP7cSnOLfxR36pg53g",
+      "publishedAt": "2026-11-27T10:00:16Z",
+      "viewCount": 1726491,
+      "durationSec": 151,
+      "subCount": 9010,
+      "ratio": 19161.9422863485,
+      "viewsPerHour": 5639,
       "hiddenSubs": false
     },
     {
@@ -194,11 +194,11 @@
       "channelTitle": "맛있는 이야기 마을",
       "channelId": "UCgW8hcfoeqgYuCt6duDbu7Q",
       "publishedAt": "2026-11-19T08:30:05Z",
-      "viewCount": 776725,
+      "viewCount": 779525,
       "durationSec": 158,
-      "subCount": 4300,
-      "ratio": 18063.372093023256,
-      "viewsPerHour": 1604,
+      "subCount": 4320,
+      "ratio": 18044.560185185186,
+      "viewsPerHour": 1560,
       "hiddenSubs": false
     },
     {
@@ -210,27 +210,11 @@
       "channelTitle": "옛사랑 극장",
       "channelId": "UCKLiw3XuA0OZTitTyddTojA",
       "publishedAt": "2026-11-21T07:57:16Z",
-      "viewCount": 1630157,
+      "viewCount": 1678438,
       "durationSec": 160,
-      "subCount": 9290,
-      "ratio": 17547.438105489775,
-      "viewsPerHour": 3732,
-      "hiddenSubs": false
-    },
-    {
-      "id": {
-        "videoId": "Uwpp3Nvcvns"
-      },
-      "title": "국밥 한 그릇 대접했더니 벌어진 일   #감동드라마 #ai드라마 #휴먼스토리 #반전드라마  #기막힌",
-      "thumbnail": "https://i.ytimg.com/vi/Uwpp3Nvcvns/mqdefault.jpg",
-      "channelTitle": "스낵단편",
-      "channelId": "UC9sQ2TuaNC_15BA__uLEiXQ",
-      "publishedAt": "2026-11-18T23:48:03Z",
-      "viewCount": 2272187,
-      "durationSec": 180,
-      "subCount": 13100,
-      "ratio": 17344.93893129771,
-      "viewsPerHour": 4609,
+      "subCount": 9540,
+      "ratio": 17593.689727463312,
+      "viewsPerHour": 3712,
       "hiddenSubs": false
     },
     {
@@ -242,27 +226,27 @@
       "channelTitle": "편안한 마음쉼터 드라마",
       "channelId": "UCDFFL5_qBe9AuiOQ4KkJaZg",
       "publishedAt": "2026-11-27T23:00:33Z",
-      "viewCount": 4370852,
+      "viewCount": 4419653,
       "durationSec": 150,
-      "subCount": 25500,
-      "ratio": 17140.596078431372,
-      "viewsPerHour": 15734,
+      "subCount": 25800,
+      "ratio": 17130.437984496122,
+      "viewsPerHour": 15076,
       "hiddenSubs": false
     },
     {
       "id": {
-        "videoId": "4GVBAruWykw"
+        "videoId": "pAGbi8EGM24"
       },
-      "title": "10년 동안 보내 주던 생활비를 하루아침에 끊은 딸, 그 이유를 알고 저는 한 푼도 안 쓴 장부를 꺼냈습니다",
-      "thumbnail": "https://i.ytimg.com/vi/4GVBAruWykw/mqdefault.jpg",
-      "channelTitle": "엄마의 장부",
-      "channelId": "UC3HPwl-JBXTbFruTZ6Ziqhw",
-      "publishedAt": "2026-11-18T21:45:14Z",
-      "viewCount": 184516,
-      "durationSec": 148,
-      "subCount": 1150,
-      "ratio": 16044.869565217392,
-      "viewsPerHour": 373,
+      "title": "연휴 밤 치킨 사러 간 남편이 전화로 속삭인 말에 숨이 막혔습니다",
+      "thumbnail": "https://i.ytimg.com/vi/pAGbi8EGM24/mqdefault.jpg",
+      "channelTitle": "알짜노트",
+      "channelId": "UCJFPTbKVT_EKM2_XjeG7kEA",
+      "publishedAt": "2026-12-07T03:00:00Z",
+      "viewCount": 101402,
+      "durationSec": 180,
+      "subCount": 599,
+      "ratio": 16928.54757929883,
+      "viewsPerHour": 1386,
       "hiddenSubs": false
     },
     {
@@ -274,11 +258,11 @@
       "channelTitle": "박작가의 스토리",
       "channelId": "UCulUCHEZSHJy7ZwjS7TmYfQ",
       "publishedAt": "2026-12-05T00:51:31Z",
-      "viewCount": 298522,
+      "viewCount": 315288,
       "durationSec": 104,
-      "subCount": 1890,
-      "ratio": 15794.814814814814,
-      "viewsPerHour": 2765,
+      "subCount": 1950,
+      "ratio": 16168.615384615385,
+      "viewsPerHour": 2557,
       "hiddenSubs": false
     },
     {
@@ -290,11 +274,11 @@
       "channelTitle": "오청 | 오늘도청춘극장",
       "channelId": "UCEuJ_aLrBsNbNnRIyVOLs8w",
       "publishedAt": "2026-11-23T23:30:21Z",
-      "viewCount": 27154,
+      "viewCount": 27156,
       "durationSec": 61,
       "subCount": 187,
-      "ratio": 14520.855614973263,
-      "viewsPerHour": 73,
+      "ratio": 14521.92513368984,
+      "viewsPerHour": 70,
       "hiddenSubs": false
     },
     {
@@ -306,11 +290,27 @@
       "channelTitle": "아뵤",
       "channelId": "UC7o9w6FHbpgxhWC5ycwwtFA",
       "publishedAt": "2026-11-23T02:50:03Z",
-      "viewCount": 65788,
+      "viewCount": 65790,
       "durationSec": 73,
       "subCount": 472,
-      "ratio": 13938.135593220337,
-      "viewsPerHour": 167,
+      "ratio": 13938.5593220339,
+      "viewsPerHour": 161,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "yj2ImCyJXwQ"
+      },
+      "title": "내가 돈 내고 먹을게 그래야 내가 편해 #한국드라마 #숏드라마 #반찬가게 #감동 #인정 #AI드라마 #현대드라마 #골목 #부녀회 #존중",
+      "thumbnail": "https://i.ytimg.com/vi/yj2ImCyJXwQ/mqdefault.jpg",
+      "channelTitle": "Matthew Gren",
+      "channelId": "UCyPc7ExNRygCrzCTm9GqYnw",
+      "publishedAt": "2026-11-27T04:15:21Z",
+      "viewCount": 1624858,
+      "durationSec": 167,
+      "subCount": 11800,
+      "ratio": 13769.983050847457,
+      "viewsPerHour": 5209,
       "hiddenSubs": false
     },
     {
@@ -322,11 +322,11 @@
       "channelTitle": "은하수사연극장",
       "channelId": "UC-D63tkc5MGaIJ_kryl6_cw",
       "publishedAt": "2026-11-27T00:30:25Z",
-      "viewCount": 2833848,
+      "viewCount": 2848920,
       "durationSec": 63,
-      "subCount": 20400,
-      "ratio": 13891.411764705881,
-      "viewsPerHour": 9437,
+      "subCount": 20700,
+      "ratio": 13762.898550724636,
+      "viewsPerHour": 9025,
       "hiddenSubs": false
     },
     {
@@ -338,11 +338,11 @@
       "channelTitle": "반전시네마",
       "channelId": "UChbRtPQtA1AtIk9nBveb76Q",
       "publishedAt": "2026-11-24T06:40:35Z",
-      "viewCount": 4878265,
+      "viewCount": 4917188,
       "durationSec": 153,
-      "subCount": 36200,
-      "ratio": 13475.870165745857,
-      "viewsPerHour": 13324,
+      "subCount": 36500,
+      "ratio": 13471.74794520548,
+      "viewsPerHour": 12889,
       "hiddenSubs": false
     },
     {
@@ -354,11 +354,11 @@
       "channelTitle": "RE:studio",
       "channelId": "UCbSk3_6s26MX6rNVwDolV0Q",
       "publishedAt": "2026-12-05T16:38:36Z",
-      "viewCount": 76430,
+      "viewCount": 80998,
       "durationSec": 93,
-      "subCount": 641,
-      "ratio": 11923.55694227769,
-      "viewsPerHour": 829,
+      "subCount": 657,
+      "ratio": 12328.462709284626,
+      "viewsPerHour": 753,
       "hiddenSubs": false
     },
     {
@@ -370,11 +370,11 @@
       "channelTitle": "감동가득",
       "channelId": "UCC_OohxyuRcDeYjAdReKFGA",
       "publishedAt": "2026-11-29T07:07:41Z",
-      "viewCount": 3509142,
+      "viewCount": 3554899,
       "durationSec": 162,
-      "subCount": 32900,
-      "ratio": 10666.085106382978,
-      "viewsPerHour": 14283,
+      "subCount": 33300,
+      "ratio": 10675.372372372372,
+      "viewsPerHour": 13618,
       "hiddenSubs": false
     },
     {
@@ -386,11 +386,11 @@
       "channelTitle": "빛나는 인생 드라마",
       "channelId": "UCHWeZLlZBnAbqocrJK0akfA",
       "publishedAt": "2026-11-23T08:00:15Z",
-      "viewCount": 3511252,
+      "viewCount": 3555497,
       "durationSec": 172,
-      "subCount": 34400,
-      "ratio": 10207.127906976744,
-      "viewsPerHour": 9031,
+      "subCount": 34500,
+      "ratio": 10305.7884057971,
+      "viewsPerHour": 8797,
       "hiddenSubs": false
     },
     {
@@ -404,9 +404,9 @@
       "publishedAt": "2026-11-29T01:51:56Z",
       "viewCount": 60045,
       "durationSec": 143,
-      "subCount": 637,
-      "ratio": 9426.216640502354,
-      "viewsPerHour": 239,
+      "subCount": 638,
+      "ratio": 9411.442006269594,
+      "viewsPerHour": 225,
       "hiddenSubs": false
     },
     {
@@ -418,11 +418,11 @@
       "channelTitle": "드라마",
       "channelId": "UC-ZvtLspfPbhcGEQ8vfComA",
       "publishedAt": "2026-11-19T12:45:08Z",
-      "viewCount": 418995,
+      "viewCount": 419097,
       "durationSec": 121,
       "subCount": 4520,
-      "ratio": 9269.800884955752,
-      "viewsPerHour": 873,
+      "ratio": 9272.057522123892,
+      "viewsPerHour": 846,
       "hiddenSubs": false
     },
     {
@@ -434,11 +434,11 @@
       "channelTitle": "인공공",
       "channelId": "UCQzaEDufcNBrAf_2E0zexzA",
       "publishedAt": "2026-11-26T00:00:09Z",
-      "viewCount": 3133183,
+      "viewCount": 3155863,
       "durationSec": 106,
-      "subCount": 34100,
-      "ratio": 9188.219941348972,
-      "viewsPerHour": 9646,
+      "subCount": 34200,
+      "ratio": 9227.669590643274,
+      "viewsPerHour": 9277,
       "hiddenSubs": false
     },
     {
@@ -450,11 +450,11 @@
       "channelTitle": "알았셩",
       "channelId": "UCiofSfB9CzzNBQgX7u3-DMA",
       "publishedAt": "2026-11-23T06:00:31Z",
-      "viewCount": 965431,
+      "viewCount": 966041,
       "durationSec": 113,
       "subCount": 10700,
-      "ratio": 9022.719626168224,
-      "viewsPerHour": 2470,
+      "ratio": 9028.420560747663,
+      "viewsPerHour": 2378,
       "hiddenSubs": false
     },
     {
@@ -466,11 +466,11 @@
       "channelTitle": "아사리판 극장",
       "channelId": "UCbVv0A_Bc3Q_fKT6IeR7R6Q",
       "publishedAt": "2026-11-22T05:00:15Z",
-      "viewCount": 592150,
+      "viewCount": 594943,
       "durationSec": 142,
-      "subCount": 6590,
-      "ratio": 8985.584218512899,
-      "viewsPerHour": 1424,
+      "subCount": 6610,
+      "ratio": 9000.650529500757,
+      "viewsPerHour": 1380,
       "hiddenSubs": false
     },
     {
@@ -482,11 +482,11 @@
       "channelTitle": "지금이거봐",
       "channelId": "UCcoXsmuAkp3i10UQiDsqMEA",
       "publishedAt": "2026-11-25T08:45:22Z",
-      "viewCount": 1080023,
+      "viewCount": 1080530,
       "durationSec": 79,
       "subCount": 12100,
-      "ratio": 8925.809917355371,
-      "viewsPerHour": 3176,
+      "ratio": 8930,
+      "viewsPerHour": 3040,
       "hiddenSubs": false
     },
     {
@@ -498,11 +498,11 @@
       "channelTitle": "이게실화냐",
       "channelId": "UCvLEC4AGql8vl5rIkQ0vW1A",
       "publishedAt": "2026-11-20T08:00:09Z",
-      "viewCount": 99624,
+      "viewCount": 99798,
       "durationSec": 121,
-      "subCount": 1160,
-      "ratio": 8588.275862068966,
-      "viewsPerHour": 216,
+      "subCount": 1170,
+      "ratio": 8529.74358974359,
+      "viewsPerHour": 210,
       "hiddenSubs": false
     },
     {
@@ -514,11 +514,11 @@
       "channelTitle": "심쿵무비",
       "channelId": "UCdUEPJNu1mvbi0QfQAkDKfw",
       "publishedAt": "2026-11-25T10:38:03Z",
-      "viewCount": 1834256,
+      "viewCount": 1834420,
       "durationSec": 78,
       "subCount": 21700,
-      "ratio": 8452.792626728111,
-      "viewsPerHour": 5424,
+      "ratio": 8453.548387096775,
+      "viewsPerHour": 5189,
       "hiddenSubs": false
     },
     {
@@ -530,11 +530,11 @@
       "channelTitle": "JOBS STUDIO",
       "channelId": "UCe1c0pT_STQIuuGlEopHq1w",
       "publishedAt": "2026-11-22T22:00:25Z",
-      "viewCount": 113963,
+      "viewCount": 113971,
       "durationSec": 104,
       "subCount": 1360,
-      "ratio": 8379.632352941177,
-      "viewsPerHour": 286,
+      "ratio": 8380.220588235294,
+      "viewsPerHour": 275,
       "hiddenSubs": false
     },
     {
@@ -546,11 +546,11 @@
       "channelTitle": "찐드라 | 안방극장",
       "channelId": "UCxK8fcivddEsDwoKKPo3tbg",
       "publishedAt": "2026-11-20T13:23:19Z",
-      "viewCount": 1957171,
+      "viewCount": 1958565,
       "durationSec": 102,
       "subCount": 23800,
-      "ratio": 8223.40756302521,
-      "viewsPerHour": 4298,
+      "ratio": 8229.264705882353,
+      "viewsPerHour": 4160,
       "hiddenSubs": false
     },
     {
@@ -562,11 +562,11 @@
       "channelTitle": "호기심탐사선",
       "channelId": "UCQ_ldcnG7kWWJmbXuz3P2FA",
       "publishedAt": "2026-11-29T03:00:19Z",
-      "viewCount": 848358,
+      "viewCount": 854828,
       "durationSec": 148,
       "subCount": 10600,
-      "ratio": 8003.377358490566,
-      "viewsPerHour": 3396,
+      "ratio": 8064.415094339623,
+      "viewsPerHour": 3224,
       "hiddenSubs": false
     },
     {
@@ -578,11 +578,27 @@
       "channelTitle": "명작가의 숏드라마",
       "channelId": "UChwcEsoIg8OyjaMpTc5NraA",
       "publishedAt": "2026-11-29T08:02:27Z",
-      "viewCount": 1661398,
+      "viewCount": 1672483,
       "durationSec": 109,
-      "subCount": 20900,
-      "ratio": 7949.272727272728,
-      "viewsPerHour": 6788,
+      "subCount": 21000,
+      "ratio": 7964.204761904762,
+      "viewsPerHour": 6429,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "LDwmWv4sPWM"
+      },
+      "title": "트럭모는남편 #사이다 #사이다사연 #동창모임 #친구남편 #집주인 #반전사연 #참교육 #시니어사연 #쇼츠",
+      "thumbnail": "https://i.ytimg.com/vi/LDwmWv4sPWM/mqdefault.jpg",
+      "channelTitle": "박작가의 스토리",
+      "channelId": "UCulUCHEZSHJy7ZwjS7TmYfQ",
+      "publishedAt": "2026-12-06T03:11:52Z",
+      "viewCount": 139703,
+      "durationSec": 75,
+      "subCount": 1950,
+      "ratio": 7164.256410256411,
+      "viewsPerHour": 1441,
       "hiddenSubs": false
     },
     {
@@ -594,27 +610,11 @@
       "channelTitle": "백작가의 숏스토리",
       "channelId": "UCFOjmf4FAEfZ8CLa0008nJg",
       "publishedAt": "2026-11-22T14:08:10Z",
-      "viewCount": 1685244,
+      "viewCount": 1685518,
       "durationSec": 175,
       "subCount": 23800,
-      "ratio": 7080.857142857142,
-      "viewsPerHour": 4144,
-      "hiddenSubs": false
-    },
-    {
-      "id": {
-        "videoId": "RdEigqEDDZQ"
-      },
-      "title": "가족 식사에서 물벼락에 뺨 맞은 고아 며느리…30년 만에 딸을 찾으러 온 사람은 해외 그룹 회장이었다 #shorts",
-      "thumbnail": "https://i.ytimg.com/vi/RdEigqEDDZQ/mqdefault.jpg",
-      "channelTitle": "드라마오락관",
-      "channelId": "UC0u18RdGcovLYcITM3y6mew",
-      "publishedAt": "2026-11-18T23:13:52Z",
-      "viewCount": 6693015,
-      "durationSec": 143,
-      "subCount": 96700,
-      "ratio": 6921.421923474663,
-      "viewsPerHour": 13560,
+      "ratio": 7082.008403361344,
+      "viewsPerHour": 3994,
       "hiddenSubs": false
     },
     {
@@ -626,11 +626,27 @@
       "channelTitle": "김치스매시",
       "channelId": "UCD7SoPXP7bQ1nBtsT1W17tQ",
       "publishedAt": "2026-11-23T06:02:21Z",
-      "viewCount": 1414134,
+      "viewCount": 1419808,
       "durationSec": 162,
-      "subCount": 21100,
-      "ratio": 6702.056872037914,
-      "viewsPerHour": 3619,
+      "subCount": 21200,
+      "ratio": 6697.207547169812,
+      "viewsPerHour": 3496,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "X89o5SBIGeI"
+      },
+      "title": "오늘 이거 축의금으로 치자 결혼 잘해 #한국드라마 #숏드라마 #남주 #신분반전 #사이다 #복수 #AI드라마 #현대드라마 #재벌 #전여친",
+      "thumbnail": "https://i.ytimg.com/vi/X89o5SBIGeI/mqdefault.jpg",
+      "channelTitle": "CubeCrusher",
+      "channelId": "UCS44U67XQ1Bwl6Xacn85dvQ",
+      "publishedAt": "2026-11-24T06:19:34Z",
+      "viewCount": 1556746,
+      "durationSec": 106,
+      "subCount": 23300,
+      "ratio": 6681.31330472103,
+      "viewsPerHour": 4077,
       "hiddenSubs": false
     },
     {
@@ -642,11 +658,11 @@
       "channelTitle": "“深”情娱乐",
       "channelId": "UCaEuMXAYZZSeLIHKRr5kU3w",
       "publishedAt": "2026-11-23T00:17:06Z",
-      "viewCount": 3706997,
+      "viewCount": 3723512,
       "durationSec": 62,
-      "subCount": 56100,
-      "ratio": 6607.837789661319,
-      "viewsPerHour": 9349,
+      "subCount": 56700,
+      "ratio": 6567.040564373898,
+      "viewsPerHour": 9040,
       "hiddenSubs": false
     },
     {
@@ -658,27 +674,11 @@
       "channelTitle": "JOBS STUDIO",
       "channelId": "UCe1c0pT_STQIuuGlEopHq1w",
       "publishedAt": "2026-11-21T04:33:59Z",
-      "viewCount": 87381,
+      "viewCount": 87394,
       "durationSec": 95,
       "subCount": 1360,
-      "ratio": 6425.073529411765,
-      "viewsPerHour": 198,
-      "hiddenSubs": false
-    },
-    {
-      "id": {
-        "videoId": "J0KA8vVw_zU"
-      },
-      "title": "칠순 잔치에 내연녀 데려온 남편의 최후 #시니어드라마 #사이다사연",
-      "thumbnail": "https://i.ytimg.com/vi/J0KA8vVw_zU/mqdefault.jpg",
-      "channelTitle": "갓딴",
-      "channelId": "UCLeJ-VZDPKh3UjfhrrkmcNw",
-      "publishedAt": "2026-12-06T00:25:06Z",
-      "viewCount": 1697716,
-      "durationSec": 180,
-      "subCount": 26600,
-      "ratio": 6382.390977443609,
-      "viewsPerHour": 20118,
+      "ratio": 6426.029411764706,
+      "viewsPerHour": 192,
       "hiddenSubs": false
     },
     {
@@ -690,11 +690,11 @@
       "channelTitle": "1분 연속극",
       "channelId": "UCWMhgLcl5eam5jWX3IZwg2A",
       "publishedAt": "2026-11-29T10:00:18Z",
-      "viewCount": 135932,
+      "viewCount": 136858,
       "durationSec": 117,
-      "subCount": 2130,
-      "ratio": 6381.784037558686,
-      "viewsPerHour": 560,
+      "subCount": 2140,
+      "ratio": 6395.2336448598135,
+      "viewsPerHour": 530,
       "hiddenSubs": false
     },
     {
@@ -706,11 +706,27 @@
       "channelTitle": "박작가의 숏드라마",
       "channelId": "UCxxjUyTTMX-hciRrmFzHE8Q",
       "publishedAt": "2026-11-29T08:23:45Z",
-      "viewCount": 6247046,
+      "viewCount": 6320894,
       "durationSec": 116,
-      "subCount": 99200,
-      "ratio": 6297.425403225807,
-      "viewsPerHour": 25560,
+      "subCount": 99600,
+      "ratio": 6346.279116465863,
+      "viewsPerHour": 24332,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "J0KA8vVw_zU"
+      },
+      "title": "칠순 잔치에 내연녀 데려온 남편의 최후 #시니어드라마 #사이다사연",
+      "thumbnail": "https://i.ytimg.com/vi/J0KA8vVw_zU/mqdefault.jpg",
+      "channelTitle": "갓딴",
+      "channelId": "UCLeJ-VZDPKh3UjfhrrkmcNw",
+      "publishedAt": "2026-12-06T00:25:06Z",
+      "viewCount": 1825484,
+      "durationSec": 180,
+      "subCount": 29700,
+      "ratio": 6146.410774410774,
+      "viewsPerHour": 18300,
       "hiddenSubs": false
     },
     {
@@ -726,7 +742,7 @@
       "durationSec": 163,
       "subCount": 5510,
       "ratio": 5992.613430127041,
-      "viewsPerHour": 817,
+      "viewsPerHour": 787,
       "hiddenSubs": false
     },
     {
@@ -738,11 +754,11 @@
       "channelTitle": "스낵단편",
       "channelId": "UC9sQ2TuaNC_15BA__uLEiXQ",
       "publishedAt": "2026-11-22T02:55:10Z",
-      "viewCount": 759867,
+      "viewCount": 760904,
       "durationSec": 180,
       "subCount": 13100,
-      "ratio": 5800.511450381679,
-      "viewsPerHour": 1818,
+      "ratio": 5808.427480916031,
+      "viewsPerHour": 1756,
       "hiddenSubs": false
     },
     {
@@ -754,11 +770,11 @@
       "channelTitle": "감동가득",
       "channelId": "UCC_OohxyuRcDeYjAdReKFGA",
       "publishedAt": "2026-11-23T10:13:07Z",
-      "viewCount": 1845555,
+      "viewCount": 1852245,
       "durationSec": 150,
-      "subCount": 32900,
-      "ratio": 5609.589665653495,
-      "viewsPerHour": 4774,
+      "subCount": 33300,
+      "ratio": 5562.2972972972975,
+      "viewsPerHour": 4608,
       "hiddenSubs": false
     },
     {
@@ -770,11 +786,11 @@
       "channelTitle": "감동 숏 드라마",
       "channelId": "UC0gHd7AWCDBww1pol33cLEg",
       "publishedAt": "2026-11-25T01:58:00Z",
-      "viewCount": 251159,
+      "viewCount": 251168,
       "durationSec": 180,
       "subCount": 4590,
-      "ratio": 5471.8736383442265,
-      "viewsPerHour": 724,
+      "ratio": 5472.0697167756,
+      "viewsPerHour": 693,
       "hiddenSubs": false
     },
     {
@@ -786,11 +802,11 @@
       "channelTitle": "큭한입",
       "channelId": "UCvb8feS-szyjHjg1lhlIA9w",
       "publishedAt": "2026-11-24T14:25:03Z",
-      "viewCount": 599353,
+      "viewCount": 600161,
       "durationSec": 108,
-      "subCount": 11100,
-      "ratio": 5399.576576576576,
-      "viewsPerHour": 1672,
+      "subCount": 11200,
+      "ratio": 5358.580357142857,
+      "viewsPerHour": 1606,
       "hiddenSubs": false
     },
     {
@@ -802,11 +818,11 @@
       "channelTitle": "이게실화냐",
       "channelId": "UCvLEC4AGql8vl5rIkQ0vW1A",
       "publishedAt": "2026-11-19T08:00:18Z",
-      "viewCount": 61567,
+      "viewCount": 61581,
       "durationSec": 89,
-      "subCount": 1160,
-      "ratio": 5307.5,
-      "viewsPerHour": 127,
+      "subCount": 1170,
+      "ratio": 5263.333333333333,
+      "viewsPerHour": 123,
       "hiddenSubs": false
     },
     {
@@ -818,11 +834,11 @@
       "channelTitle": "드라마캐치 - 캐치티비 ",
       "channelId": "UC62DT62SlCiQyT1NV8xZZZA",
       "publishedAt": "2026-11-30T19:30:17Z",
-      "viewCount": 567342,
+      "viewCount": 567886,
       "durationSec": 110,
       "subCount": 11100,
-      "ratio": 5111.189189189189,
-      "viewsPerHour": 2711,
+      "ratio": 5116.09009009009,
+      "viewsPerHour": 2528,
       "hiddenSubs": false
     },
     {
@@ -834,11 +850,11 @@
       "channelTitle": "속 뚫리는 사연",
       "channelId": "UCgPsQOJBdeZ1cR9GjX1PlCA",
       "publishedAt": "2026-11-20T03:03:56Z",
-      "viewCount": 351016,
+      "viewCount": 351030,
       "durationSec": 88,
-      "subCount": 7040,
-      "ratio": 4986.022727272727,
-      "viewsPerHour": 754,
+      "subCount": 7070,
+      "ratio": 4965.063649222065,
+      "viewsPerHour": 730,
       "hiddenSubs": false
     },
     {
@@ -850,11 +866,11 @@
       "channelTitle": "웁스드라마 OOPS DRAMA",
       "channelId": "UCdGf4d3oqcn3_roUHxj1OmA",
       "publishedAt": "2026-12-02T03:50:16Z",
-      "viewCount": 1009027,
+      "viewCount": 1016128,
       "durationSec": 180,
-      "subCount": 20700,
-      "ratio": 4874.526570048309,
-      "viewsPerHour": 5702,
+      "subCount": 20800,
+      "ratio": 4885.230769230769,
+      "viewsPerHour": 5283,
       "hiddenSubs": false
     },
     {
@@ -866,11 +882,11 @@
       "channelTitle": "세로필름 | 숏드라마",
       "channelId": "UCUcV6hwW-tprTtpWmz9264A",
       "publishedAt": "2026-11-24T10:00:12Z",
-      "viewCount": 645154,
+      "viewCount": 650134,
       "durationSec": 68,
-      "subCount": 14500,
-      "ratio": 4449.337931034483,
-      "viewsPerHour": 1778,
+      "subCount": 14600,
+      "ratio": 4452.972602739726,
+      "viewsPerHour": 1719,
       "hiddenSubs": false
     },
     {
@@ -882,11 +898,11 @@
       "channelTitle": "탈북파이터TV",
       "channelId": "UCjoAriWqT8ipSOWrxe6qUmg",
       "publishedAt": "2026-11-22T23:40:20Z",
-      "viewCount": 2402310,
+      "viewCount": 2415776,
       "durationSec": 76,
-      "subCount": 55100,
-      "ratio": 4359.909255898367,
-      "viewsPerHour": 6049,
+      "subCount": 55200,
+      "ratio": 4376.40579710145,
+      "viewsPerHour": 5856,
       "hiddenSubs": false
     },
     {
@@ -898,43 +914,11 @@
       "channelTitle": "큭한입",
       "channelId": "UCvb8feS-szyjHjg1lhlIA9w",
       "publishedAt": "2026-11-25T22:29:30Z",
-      "viewCount": 478274,
+      "viewCount": 482006,
       "durationSec": 150,
-      "subCount": 11100,
-      "ratio": 4308.774774774774,
-      "viewsPerHour": 1466,
-      "hiddenSubs": false
-    },
-    {
-      "id": {
-        "videoId": "1yGEihz2d4c"
-      },
-      "title": "장화와홍련전65 #조선사극 #AI사극 #숏폼드라마 #장화",
-      "thumbnail": "https://i.ytimg.com/vi/1yGEihz2d4c/mqdefault.jpg",
-      "channelTitle": "스타일와이2",
-      "channelId": "UCHYnRBLOu0qBf66E1pXUhzg",
-      "publishedAt": "2026-11-28T05:40:15Z",
-      "viewCount": 166606,
-      "durationSec": 63,
-      "subCount": 4000,
-      "ratio": 4165.15,
-      "viewsPerHour": 614,
-      "hiddenSubs": false
-    },
-    {
-      "id": {
-        "videoId": "e-zNgMta72w"
-      },
-      "title": "앞치마를 벗어던진 시어머니 #drama #가족갈등 #드라마 #막장드라마 #결혼 #쇼츠 #shorts #고부갈등",
-      "thumbnail": "https://i.ytimg.com/vi/e-zNgMta72w/mqdefault.jpg",
-      "channelTitle": "알았셩",
-      "channelId": "UCiofSfB9CzzNBQgX7u3-DMA",
-      "publishedAt": "2026-11-20T16:00:25Z",
-      "viewCount": 444943,
-      "durationSec": 158,
-      "subCount": 10700,
-      "ratio": 4158.345794392523,
-      "viewsPerHour": 983,
+      "subCount": 11200,
+      "ratio": 4303.625,
+      "viewsPerHour": 1411,
       "hiddenSubs": false
     },
     {
@@ -946,11 +930,11 @@
       "channelTitle": "이웃집드라마",
       "channelId": "UCDPC8vnkz0y-6DvaGze3LIg",
       "publishedAt": "2026-11-20T01:00:24Z",
-      "viewCount": 2867044,
+      "viewCount": 2905812,
       "durationSec": 61,
       "subCount": 69200,
-      "ratio": 4143.127167630058,
-      "viewsPerHour": 6129,
+      "ratio": 4199.150289017341,
+      "viewsPerHour": 6014,
       "hiddenSubs": false
     },
     {
@@ -962,11 +946,43 @@
       "channelTitle": "hb q",
       "channelId": "UCZcFMAT0rYL6JmAWonTQ1UQ",
       "publishedAt": "2026-11-29T04:11:46Z",
-      "viewCount": 2264031,
+      "viewCount": 2307888,
       "durationSec": 98,
-      "subCount": 54800,
-      "ratio": 4131.443430656935,
-      "viewsPerHour": 9107,
+      "subCount": 55100,
+      "ratio": 4188.5444646098,
+      "viewsPerHour": 8743,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "e-zNgMta72w"
+      },
+      "title": "앞치마를 벗어던진 시어머니 #drama #가족갈등 #드라마 #막장드라마 #결혼 #쇼츠 #shorts #고부갈등",
+      "thumbnail": "https://i.ytimg.com/vi/e-zNgMta72w/mqdefault.jpg",
+      "channelTitle": "알았셩",
+      "channelId": "UCiofSfB9CzzNBQgX7u3-DMA",
+      "publishedAt": "2026-11-20T16:00:25Z",
+      "viewCount": 445849,
+      "durationSec": 158,
+      "subCount": 10700,
+      "ratio": 4166.813084112149,
+      "viewsPerHour": 952,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "1yGEihz2d4c"
+      },
+      "title": "장화와홍련전65 #조선사극 #AI사극 #숏폼드라마 #장화",
+      "thumbnail": "https://i.ytimg.com/vi/1yGEihz2d4c/mqdefault.jpg",
+      "channelTitle": "스타일와이2",
+      "channelId": "UCHYnRBLOu0qBf66E1pXUhzg",
+      "publishedAt": "2026-11-28T05:40:15Z",
+      "viewCount": 166797,
+      "durationSec": 63,
+      "subCount": 4010,
+      "ratio": 4159.526184538653,
+      "viewsPerHour": 582,
       "hiddenSubs": false
     },
     {
@@ -978,11 +994,11 @@
       "channelTitle": "인생사연한자락",
       "channelId": "UCE2icl9n8Xo_lY2UcaF3yVA",
       "publishedAt": "2026-11-20T08:00:14Z",
-      "viewCount": 2368545,
+      "viewCount": 2393614,
       "durationSec": 174,
-      "subCount": 58900,
-      "ratio": 4021.2988115449916,
-      "viewsPerHour": 5140,
+      "subCount": 59400,
+      "ratio": 4029.653198653199,
+      "viewsPerHour": 5027,
       "hiddenSubs": false
     },
     {
@@ -994,11 +1010,11 @@
       "channelTitle": "대문 너머 사연",
       "channelId": "UCbmUK-gj12JPeTSKNZw9pDw",
       "publishedAt": "2026-11-22T07:30:08Z",
-      "viewCount": 504575,
+      "viewCount": 504579,
       "durationSec": 92,
       "subCount": 12700,
-      "ratio": 3973.0314960629917,
-      "viewsPerHour": 1221,
+      "ratio": 3973.0629921259842,
+      "viewsPerHour": 1177,
       "hiddenSubs": false
     },
     {
@@ -1010,11 +1026,11 @@
       "channelTitle": "홍감독의 안방극장",
       "channelId": "UCUO8PqCpxdeDEcmaF3Qt1wA",
       "publishedAt": "2026-11-21T06:00:27Z",
-      "viewCount": 1954690,
+      "viewCount": 1963563,
       "durationSec": 143,
-      "subCount": 49400,
-      "ratio": 3956.862348178138,
-      "viewsPerHour": 4455,
+      "subCount": 49500,
+      "ratio": 3966.793939393939,
+      "viewsPerHour": 4323,
       "hiddenSubs": false
     },
     {
@@ -1026,11 +1042,11 @@
       "channelTitle": "사연극장",
       "channelId": "UCcW_IU08OmPkJSrmmkZ8jUw",
       "publishedAt": "2026-11-24T09:30:22Z",
-      "viewCount": 43820,
+      "viewCount": 43845,
       "durationSec": 167,
       "subCount": 1150,
-      "ratio": 3810.434782608696,
-      "viewsPerHour": 121,
+      "ratio": 3812.608695652174,
+      "viewsPerHour": 116,
       "hiddenSubs": false
     },
     {
@@ -1042,11 +1058,11 @@
       "channelTitle": "어른의 봄",
       "channelId": "UCb6jTF5_-H2eLvdKPywO7iQ",
       "publishedAt": "2026-12-01T01:00:24Z",
-      "viewCount": 2177790,
+      "viewCount": 2212757,
       "durationSec": 173,
-      "subCount": 57800,
-      "ratio": 3767.80276816609,
-      "viewsPerHour": 10686,
+      "subCount": 58400,
+      "ratio": 3788.967465753424,
+      "viewsPerHour": 10096,
       "hiddenSubs": false
     },
     {
@@ -1058,11 +1074,11 @@
       "channelTitle": "명작가의 숏드라마",
       "channelId": "UChwcEsoIg8OyjaMpTc5NraA",
       "publishedAt": "2026-11-27T22:00:01Z",
-      "viewCount": 760972,
+      "viewCount": 766234,
       "durationSec": 115,
-      "subCount": 20900,
-      "ratio": 3641.0143540669856,
-      "viewsPerHour": 2729,
+      "subCount": 21000,
+      "ratio": 3648.733333333333,
+      "viewsPerHour": 2605,
       "hiddenSubs": false
     },
     {
@@ -1074,27 +1090,11 @@
       "channelTitle": "단골극장",
       "channelId": "UCR7zMAaars6atni2glJs7dw",
       "publishedAt": "2026-12-03T13:00:33Z",
-      "viewCount": 2645928,
+      "viewCount": 2711946,
       "durationSec": 95,
-      "subCount": 74900,
-      "ratio": 3532.6141522029375,
-      "viewsPerHour": 18400,
-      "hiddenSubs": false
-    },
-    {
-      "id": {
-        "videoId": "kfiZMKsPfZM"
-      },
-      "title": "항암 치료를 포기한 아내에게, 열두 살 어린 남편이 손수 지어 준 것",
-      "thumbnail": "https://i.ytimg.com/vi/kfiZMKsPfZM/mqdefault.jpg",
-      "channelTitle": "나였다면?",
-      "channelId": "UChCJGodj9pFZ_7MsMDiVh9Q",
-      "publishedAt": "2026-11-30T09:00:28Z",
-      "viewCount": 108616,
-      "durationSec": 90,
-      "subCount": 3080,
-      "ratio": 3526.4935064935066,
-      "viewsPerHour": 494,
+      "subCount": 75100,
+      "ratio": 3611.113182423436,
+      "viewsPerHour": 17039,
       "hiddenSubs": false
     },
     {
@@ -1106,11 +1106,27 @@
       "channelTitle": "세로필름 | 숏드라마",
       "channelId": "UCUcV6hwW-tprTtpWmz9264A",
       "publishedAt": "2026-11-20T23:00:38Z",
-      "viewCount": 507785,
+      "viewCount": 518984,
       "durationSec": 64,
-      "subCount": 14500,
-      "ratio": 3501.965517241379,
-      "viewsPerHour": 1139,
+      "subCount": 14600,
+      "ratio": 3554.6849315068494,
+      "viewsPerHour": 1125,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "kfiZMKsPfZM"
+      },
+      "title": "항암 치료를 포기한 아내에게, 열두 살 어린 남편이 손수 지어 준 것",
+      "thumbnail": "https://i.ytimg.com/vi/kfiZMKsPfZM/mqdefault.jpg",
+      "channelTitle": "나였다면?",
+      "channelId": "UChCJGodj9pFZ_7MsMDiVh9Q",
+      "publishedAt": "2026-11-30T09:00:28Z",
+      "viewCount": 108912,
+      "durationSec": 90,
+      "subCount": 3090,
+      "ratio": 3524.660194174757,
+      "viewsPerHour": 463,
       "hiddenSubs": false
     },
     {
@@ -1122,27 +1138,11 @@
       "channelTitle": "사이다한사발TV",
       "channelId": "UCZEQFkd2Z4MdGh9Q7-PSMlw",
       "publishedAt": "2026-11-23T09:00:59Z",
-      "viewCount": 1106523,
+      "viewCount": 1112651,
       "durationSec": 133,
-      "subCount": 32600,
-      "ratio": 3394.2423312883434,
-      "viewsPerHour": 2853,
-      "hiddenSubs": false
-    },
-    {
-      "id": {
-        "videoId": "-429VtzClvs"
-      },
-      "title": "며느리에게 일 안 시키고 소파에 앉힌 시어머니의 진심 #shorts #시월드 #가족",
-      "thumbnail": "https://i.ytimg.com/vi/-429VtzClvs/mqdefault.jpg",
-      "channelTitle": "감동 숏 드라마",
-      "channelId": "UC0gHd7AWCDBww1pol33cLEg",
-      "publishedAt": "2026-11-20T04:22:35Z",
-      "viewCount": 153097,
-      "durationSec": 180,
-      "subCount": 4590,
-      "ratio": 3335.4466230936823,
-      "viewsPerHour": 330,
+      "subCount": 32700,
+      "ratio": 3402.6024464831808,
+      "viewsPerHour": 2760,
       "hiddenSubs": false
     },
     {
@@ -1154,11 +1154,27 @@
       "channelTitle": "진향",
       "channelId": "UCOkAvCNZ8f4drxY1tdyMOlQ",
       "publishedAt": "2026-11-29T19:01:20Z",
-      "viewCount": 207730,
+      "viewCount": 210741,
       "durationSec": 142,
-      "subCount": 6290,
-      "ratio": 3302.5437201907794,
-      "viewsPerHour": 889,
+      "subCount": 6300,
+      "ratio": 3345.095238095238,
+      "viewsPerHour": 846,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "-429VtzClvs"
+      },
+      "title": "며느리에게 일 안 시키고 소파에 앉힌 시어머니의 진심 #shorts #시월드 #가족",
+      "thumbnail": "https://i.ytimg.com/vi/-429VtzClvs/mqdefault.jpg",
+      "channelTitle": "감동 숏 드라마",
+      "channelId": "UC0gHd7AWCDBww1pol33cLEg",
+      "publishedAt": "2026-11-20T04:22:35Z",
+      "viewCount": 153120,
+      "durationSec": 180,
+      "subCount": 4590,
+      "ratio": 3335.947712418301,
+      "viewsPerHour": 319,
       "hiddenSubs": false
     },
     {
@@ -1170,11 +1186,11 @@
       "channelTitle": "은하수사연극장",
       "channelId": "UC-D63tkc5MGaIJ_kryl6_cw",
       "publishedAt": "2026-11-28T12:04:34Z",
-      "viewCount": 655694,
+      "viewCount": 657711,
       "durationSec": 67,
-      "subCount": 20400,
-      "ratio": 3214.1862745098038,
-      "viewsPerHour": 2477,
+      "subCount": 20700,
+      "ratio": 3177.3478260869565,
+      "viewsPerHour": 2348,
       "hiddenSubs": false
     },
     {
@@ -1186,27 +1202,11 @@
       "channelTitle": "유머보따리 숏드라마",
       "channelId": "UCGKyvsdgJqMjlcYoOPpKpZg",
       "publishedAt": "2026-12-04T05:03:00Z",
-      "viewCount": 1640809,
+      "viewCount": 1715210,
       "durationSec": 127,
-      "subCount": 53700,
-      "ratio": 3055.510242085661,
-      "viewsPerHour": 12843,
-      "hiddenSubs": false
-    },
-    {
-      "id": {
-        "videoId": "UrJxOqa932g"
-      },
-      "title": "동서가 지금 베토벤을 치겠다고?\" 고졸 동서 무시하던 음대교수 형님은 결국..ㅣ노후사연ㅣ감동사연ㅣ사연라디오ㅣ오디오북ㅣ반전사이다",
-      "thumbnail": "https://i.ytimg.com/vi/UrJxOqa932g/mqdefault.jpg",
-      "channelTitle": "은하수사연극장",
-      "channelId": "UC-D63tkc5MGaIJ_kryl6_cw",
-      "publishedAt": "2026-11-24T08:44:56Z",
-      "viewCount": 621567,
-      "durationSec": 60,
-      "subCount": 20400,
-      "ratio": 3046.8970588235293,
-      "viewsPerHour": 1707,
+      "subCount": 54100,
+      "ratio": 3170.4436229205176,
+      "viewsPerHour": 11984,
       "hiddenSubs": false
     },
     {
@@ -1218,11 +1218,27 @@
       "channelTitle": "어이극장🙃",
       "channelId": "UCQfaMoB2Hxn21VxpDCF3nSQ",
       "publishedAt": "2026-12-01T11:00:26Z",
-      "viewCount": 3254778,
+      "viewCount": 3309020,
       "durationSec": 170,
-      "subCount": 108000,
-      "ratio": 3013.6833333333334,
-      "viewsPerHour": 16795,
+      "subCount": 109000,
+      "ratio": 3035.7981651376144,
+      "viewsPerHour": 15820,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "UrJxOqa932g"
+      },
+      "title": "동서가 지금 베토벤을 치겠다고?\" 고졸 동서 무시하던 음대교수 형님은 결국..ㅣ노후사연ㅣ감동사연ㅣ사연라디오ㅣ오디오북ㅣ반전사이다",
+      "thumbnail": "https://i.ytimg.com/vi/UrJxOqa932g/mqdefault.jpg",
+      "channelTitle": "은하수사연극장",
+      "channelId": "UC-D63tkc5MGaIJ_kryl6_cw",
+      "publishedAt": "2026-11-24T08:44:56Z",
+      "viewCount": 628044,
+      "durationSec": 60,
+      "subCount": 20700,
+      "ratio": 3034.0289855072465,
+      "viewsPerHour": 1655,
       "hiddenSubs": false
     },
     {
@@ -1234,11 +1250,11 @@
       "channelTitle": "막창엔사이다",
       "channelId": "UCqY5Qzs_7GLicZ1_bbiAYDg",
       "publishedAt": "2026-11-20T05:42:01Z",
-      "viewCount": 804074,
+      "viewCount": 804338,
       "durationSec": 116,
       "subCount": 27600,
-      "ratio": 2913.3115942028985,
-      "viewsPerHour": 1736,
+      "ratio": 2914.268115942029,
+      "viewsPerHour": 1681,
       "hiddenSubs": false
     },
     {
@@ -1250,11 +1266,11 @@
       "channelTitle": "건넌방 사연",
       "channelId": "UCm80i2dxnolHEX4rJBXljwQ",
       "publishedAt": "2026-11-25T22:00:09Z",
-      "viewCount": 1715218,
+      "viewCount": 1732645,
       "durationSec": 155,
-      "subCount": 61300,
-      "ratio": 2798.0717781402936,
-      "viewsPerHour": 5248,
+      "subCount": 62000,
+      "ratio": 2794.5887096774195,
+      "viewsPerHour": 5064,
       "hiddenSubs": false
     },
     {
@@ -1266,11 +1282,11 @@
       "channelTitle": "편지사연",
       "channelId": "UCfci_yV9TRx4p5WTm3M28Jg",
       "publishedAt": "2026-11-23T08:00:12Z",
-      "viewCount": 1783691,
+      "viewCount": 1794478,
       "durationSec": 158,
-      "subCount": 69100,
-      "ratio": 2581.3183791606366,
-      "viewsPerHour": 4588,
+      "subCount": 69300,
+      "ratio": 2589.434343434343,
+      "viewsPerHour": 4440,
       "hiddenSubs": false
     },
     {
@@ -1282,11 +1298,11 @@
       "channelTitle": "명작가의 숏드라마",
       "channelId": "UChwcEsoIg8OyjaMpTc5NraA",
       "publishedAt": "2026-11-27T07:30:30Z",
-      "viewCount": 538856,
+      "viewCount": 540810,
       "durationSec": 112,
-      "subCount": 20900,
-      "ratio": 2578.2583732057415,
-      "viewsPerHour": 1837,
+      "subCount": 21000,
+      "ratio": 2575.285714285714,
+      "viewsPerHour": 1752,
       "hiddenSubs": false
     },
     {
@@ -1298,11 +1314,11 @@
       "channelTitle": "인생나들이",
       "channelId": "UCgb8Fznx4DS72xi8_F66dmw",
       "publishedAt": "2026-11-30T08:28:54Z",
-      "viewCount": 516373,
+      "viewCount": 517687,
       "durationSec": 117,
       "subCount": 24500,
-      "ratio": 2107.6448979591837,
-      "viewsPerHour": 2344,
+      "ratio": 2113.0081632653064,
+      "viewsPerHour": 2196,
       "hiddenSubs": false
     },
     {
@@ -1314,11 +1330,11 @@
       "channelTitle": "큭한입",
       "channelId": "UCvb8feS-szyjHjg1lhlIA9w",
       "publishedAt": "2026-11-29T12:10:04Z",
-      "viewCount": 217209,
+      "viewCount": 217532,
       "durationSec": 108,
-      "subCount": 11100,
-      "ratio": 1956.8378378378377,
-      "viewsPerHour": 903,
+      "subCount": 11200,
+      "ratio": 1942.25,
+      "viewsPerHour": 850,
       "hiddenSubs": false
     },
     {
@@ -1330,11 +1346,27 @@
       "channelTitle": "대한민국이슈",
       "channelId": "UCzlU8_MAwVjktd9HySD2xlg",
       "publishedAt": "2026-11-24T22:15:32Z",
-      "viewCount": 980769,
+      "viewCount": 984638,
       "durationSec": 120,
-      "subCount": 50600,
-      "ratio": 1938.2786561264822,
-      "viewsPerHour": 2798,
+      "subCount": 50800,
+      "ratio": 1938.263779527559,
+      "viewsPerHour": 2691,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "35hGsWE1_ro"
+      },
+      "title": "(실화사연)며느리를 운전기사로 부려먹는 시어머니, 김치를 차에 그대로 쏟아버리고!ㅣ와우사연ㅣ세상만사ㅣ쫓겨난ㅣ쫓아낸ㅣ꽃편지사연ㅣ사연유튜브ㅣ사연튜브ㅣ반전신청사연ㅣ(사연 유튜브)(사연)",
+      "thumbnail": "https://i.ytimg.com/vi/35hGsWE1_ro/mqdefault.jpg",
+      "channelTitle": "복가득꽃길사연",
+      "channelId": "UCdFoVtVQXDsmBuENeBBoz0g",
+      "publishedAt": "2026-11-23T22:19:51Z",
+      "viewCount": 190336,
+      "durationSec": 91,
+      "subCount": 9980,
+      "ratio": 1907.1743486973946,
+      "viewsPerHour": 488,
       "hiddenSubs": false
     },
     {
@@ -1346,11 +1378,11 @@
       "channelTitle": "사연놀이",
       "channelId": "UCrcIgJ3PpL15S5iN94TYHEw",
       "publishedAt": "2026-11-22T09:54:01Z",
-      "viewCount": 70456,
+      "viewCount": 70457,
       "durationSec": 110,
-      "subCount": 3860,
-      "ratio": 1825.2849740932643,
-      "viewsPerHour": 171,
+      "subCount": 3880,
+      "ratio": 1815.9020618556704,
+      "viewsPerHour": 165,
       "hiddenSubs": false
     },
     {
@@ -1362,11 +1394,27 @@
       "channelTitle": "인생공감사연",
       "channelId": "UC8jx9dQKfUUNgFAbiYSp0Pw",
       "publishedAt": "2026-11-20T22:00:00Z",
-      "viewCount": 1151614,
+      "viewCount": 1152337,
       "durationSec": 176,
       "subCount": 64300,
-      "ratio": 1791.0015552099533,
-      "viewsPerHour": 2577,
+      "ratio": 1792.125972006221,
+      "viewsPerHour": 2493,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "37VcijEivmk"
+      },
+      "title": "10년 부은 제주도 여행 계, 다섯 아니면 안 간다며 출발을 막는 계주 할아버지",
+      "thumbnail": "https://i.ytimg.com/vi/37VcijEivmk/mqdefault.jpg",
+      "channelTitle": "인생사연한자락",
+      "channelId": "UCE2icl9n8Xo_lY2UcaF3yVA",
+      "publishedAt": "2026-12-03T08:00:27Z",
+      "viewCount": 1038044,
+      "durationSec": 180,
+      "subCount": 59400,
+      "ratio": 1747.5488215488217,
+      "viewsPerHour": 6323,
       "hiddenSubs": false
     },
     {
@@ -1378,11 +1426,11 @@
       "channelTitle": "알았셩",
       "channelId": "UCiofSfB9CzzNBQgX7u3-DMA",
       "publishedAt": "2026-11-22T08:50:35Z",
-      "viewCount": 186075,
+      "viewCount": 186254,
       "durationSec": 135,
       "subCount": 10700,
-      "ratio": 1739.0186915887848,
-      "viewsPerHour": 452,
+      "ratio": 1740.6915887850466,
+      "viewsPerHour": 436,
       "hiddenSubs": false
     },
     {
@@ -1394,11 +1442,11 @@
       "channelTitle": "Lex Niezgoda",
       "channelId": "UCVXS640aE0DYglsdxfJNuJA",
       "publishedAt": "2026-11-22T04:46:58Z",
-      "viewCount": 561724,
+      "viewCount": 561747,
       "durationSec": 126,
-      "subCount": 33700,
-      "ratio": 1666.8367952522256,
-      "viewsPerHour": 1350,
+      "subCount": 33800,
+      "ratio": 1661.973372781065,
+      "viewsPerHour": 1302,
       "hiddenSubs": false
     },
     {
@@ -1410,27 +1458,11 @@
       "channelTitle": "인생사연한자락",
       "channelId": "UCE2icl9n8Xo_lY2UcaF3yVA",
       "publishedAt": "2026-11-24T00:00:12Z",
-      "viewCount": 889220,
+      "viewCount": 890409,
       "durationSec": 168,
-      "subCount": 58900,
-      "ratio": 1509.711375212224,
-      "viewsPerHour": 2385,
-      "hiddenSubs": false
-    },
-    {
-      "id": {
-        "videoId": "QIXKU46NkM0"
-      },
-      "title": "이불을 챙겨 나간 남편이 향한곳은? #가족갈등 #막장드라마 #쇼츠 #drama #드라마 #막장쇼츠 #사이다참교육 #시어머니 #shorts",
-      "thumbnail": "https://i.ytimg.com/vi/QIXKU46NkM0/mqdefault.jpg",
-      "channelTitle": "알았셩",
-      "channelId": "UCiofSfB9CzzNBQgX7u3-DMA",
-      "publishedAt": "2026-11-23T22:00:04Z",
-      "viewCount": 153820,
-      "durationSec": 168,
-      "subCount": 10700,
-      "ratio": 1437.570093457944,
-      "viewsPerHour": 410,
+      "subCount": 59400,
+      "ratio": 1499.0050505050503,
+      "viewsPerHour": 2294,
       "hiddenSubs": false
     },
     {
@@ -1442,11 +1474,27 @@
       "channelTitle": "막장드라마 리플레이 ",
       "channelId": "UCkfUfl_Q4dZvd4C4_ZLIYmQ",
       "publishedAt": "2026-11-30T10:00:30Z",
-      "viewCount": 840321,
+      "viewCount": 856426,
       "durationSec": 94,
-      "subCount": 58800,
-      "ratio": 1429.1173469387757,
-      "viewsPerHour": 3841,
+      "subCount": 59200,
+      "ratio": 1446.6655405405404,
+      "viewsPerHour": 3657,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "QIXKU46NkM0"
+      },
+      "title": "이불을 챙겨 나간 남편이 향한곳은? #가족갈등 #막장드라마 #쇼츠 #drama #드라마 #막장쇼츠 #사이다참교육 #시어머니 #shorts",
+      "thumbnail": "https://i.ytimg.com/vi/QIXKU46NkM0/mqdefault.jpg",
+      "channelTitle": "알았셩",
+      "channelId": "UCiofSfB9CzzNBQgX7u3-DMA",
+      "publishedAt": "2026-11-23T22:00:04Z",
+      "viewCount": 153832,
+      "durationSec": 168,
+      "subCount": 10700,
+      "ratio": 1437.6822429906542,
+      "viewsPerHour": 394,
       "hiddenSubs": false
     },
     {
@@ -1458,11 +1506,11 @@
       "channelTitle": "인생역전사연집",
       "channelId": "UC1PbDLWxkVk-aTFTSrKJ1wg",
       "publishedAt": "2026-11-19T12:03:13Z",
-      "viewCount": 2364331,
+      "viewCount": 2369946,
       "durationSec": 180,
       "subCount": 170000,
-      "ratio": 1390.7829411764706,
-      "viewsPerHour": 4918,
+      "ratio": 1394.0858823529413,
+      "viewsPerHour": 4777,
       "hiddenSubs": false
     },
     {
@@ -1474,11 +1522,11 @@
       "channelTitle": "백년가족 드라마",
       "channelId": "UC_RtaboHSI49lTnvbZ-Gvhg",
       "publishedAt": "2026-11-24T10:08:36Z",
-      "viewCount": 122777,
+      "viewCount": 122790,
       "durationSec": 167,
-      "subCount": 9260,
-      "ratio": 1325.8855291576674,
-      "viewsPerHour": 339,
+      "subCount": 9440,
+      "ratio": 1300.741525423729,
+      "viewsPerHour": 325,
       "hiddenSubs": false
     },
     {
@@ -1490,11 +1538,11 @@
       "channelTitle": "건강의 등불",
       "channelId": "UCs105kQjMumbzYkzm_54Hhw",
       "publishedAt": "2026-11-22T10:00:33Z",
-      "viewCount": 115423,
+      "viewCount": 115450,
       "durationSec": 82,
-      "subCount": 8900,
-      "ratio": 1296.8876404494383,
-      "viewsPerHour": 281,
+      "subCount": 8990,
+      "ratio": 1284.2046718576196,
+      "viewsPerHour": 271,
       "hiddenSubs": false
     },
     {
@@ -1506,11 +1554,11 @@
       "channelTitle": "Reel Wild Outdoors",
       "channelId": "UCg223aiDcOTUu1wtqevhELQ",
       "publishedAt": "2026-11-28T03:52:19Z",
-      "viewCount": 303176,
+      "viewCount": 303870,
       "durationSec": 128,
-      "subCount": 24100,
-      "ratio": 1257.9917012448134,
-      "viewsPerHour": 1111,
+      "subCount": 24200,
+      "ratio": 1255.6611570247935,
+      "viewsPerHour": 1054,
       "hiddenSubs": false
     },
     {
@@ -1522,11 +1570,11 @@
       "channelTitle": "1분 연속극",
       "channelId": "UCWMhgLcl5eam5jWX3IZwg2A",
       "publishedAt": "2026-11-22T10:00:26Z",
-      "viewCount": 26573,
+      "viewCount": 26577,
       "durationSec": 115,
-      "subCount": 2130,
-      "ratio": 1247.5586854460093,
-      "viewsPerHour": 65,
+      "subCount": 2140,
+      "ratio": 1241.9158878504672,
+      "viewsPerHour": 62,
       "hiddenSubs": false
     },
     {
@@ -1542,7 +1590,23 @@
       "durationSec": 64,
       "subCount": 1810,
       "ratio": 1232.707182320442,
-      "viewsPerHour": 60,
+      "viewsPerHour": 58,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "JnBexiI9a48"
+      },
+      "title": "[사이다사연] ⚡ 로또 1등 소문에 5년 만에 나타난 자식들,  아버지의 한마디에 얼어붙다",
+      "thumbnail": "https://i.ytimg.com/vi/JnBexiI9a48/mqdefault.jpg",
+      "channelTitle": "말해도 될까요?",
+      "channelId": "UC4r61uDVZ27pdplUdlbBXrg",
+      "publishedAt": "2026-12-08T22:00:11Z",
+      "viewCount": 304906,
+      "durationSec": 108,
+      "subCount": 28000,
+      "ratio": 1088.95,
+      "viewsPerHour": 10106,
       "hiddenSubs": false
     },
     {
@@ -1554,11 +1618,11 @@
       "channelTitle": "춘희아줌마의 돈과 감정이야기",
       "channelId": "UCSAAjlgDMGisMwpLUESKjyQ",
       "publishedAt": "2026-12-02T11:15:21Z",
-      "viewCount": 251260,
+      "viewCount": 252290,
       "durationSec": 164,
       "subCount": 23700,
-      "ratio": 1060.168776371308,
-      "viewsPerHour": 1482,
+      "ratio": 1064.5147679324896,
+      "viewsPerHour": 1364,
       "hiddenSubs": false
     },
     {
@@ -1570,11 +1634,27 @@
       "channelTitle": "인생톡 고민톡",
       "channelId": "UCE3u6JUU_qzFtXMSXnhJ2fQ",
       "publishedAt": "2026-11-30T09:00:27Z",
-      "viewCount": 404328,
+      "viewCount": 404811,
       "durationSec": 105,
-      "subCount": 39300,
-      "ratio": 1028.824427480916,
-      "viewsPerHour": 1840,
+      "subCount": 39400,
+      "ratio": 1027.4390862944163,
+      "viewsPerHour": 1721,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "VWgZK1o_NGM"
+      },
+      "title": "아들 면회 날마다 김밥 서른 줄을 싸 오는 아버지",
+      "thumbnail": "https://i.ytimg.com/vi/VWgZK1o_NGM/mqdefault.jpg",
+      "channelTitle": "인생사연한자락",
+      "channelId": "UCE2icl9n8Xo_lY2UcaF3yVA",
+      "publishedAt": "2026-11-29T08:00:15Z",
+      "viewCount": 557388,
+      "durationSec": 174,
+      "subCount": 59400,
+      "ratio": 938.3636363636363,
+      "viewsPerHour": 2142,
       "hiddenSubs": false
     },
     {
@@ -1586,11 +1666,11 @@
       "channelTitle": "은빛펀치",
       "channelId": "UCU8Zq8p1E5Gy3Q-nU3bYMvw",
       "publishedAt": "2026-12-02T10:00:27Z",
-      "viewCount": 177647,
+      "viewCount": 177907,
       "durationSec": 89,
-      "subCount": 19300,
-      "ratio": 920.4507772020726,
-      "viewsPerHour": 1040,
+      "subCount": 19400,
+      "ratio": 917.0463917525773,
+      "viewsPerHour": 956,
       "hiddenSubs": false
     },
     {
@@ -1604,9 +1684,25 @@
       "publishedAt": "2026-11-19T10:00:00Z",
       "viewCount": 46147,
       "durationSec": 177,
-      "subCount": 5370,
-      "ratio": 859.3482309124767,
-      "viewsPerHour": 96,
+      "subCount": 5360,
+      "ratio": 860.9514925373134,
+      "viewsPerHour": 93,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "kNa7ws520jU"
+      },
+      "title": "장날마다 할머니들 짐을 들어 주고 꼬박꼬박 500원씩 받는 청년",
+      "thumbnail": "https://i.ytimg.com/vi/kNa7ws520jU/mqdefault.jpg",
+      "channelTitle": "인생사연한자락",
+      "channelId": "UCE2icl9n8Xo_lY2UcaF3yVA",
+      "publishedAt": "2026-12-02T00:00:37Z",
+      "viewCount": 458433,
+      "durationSec": 151,
+      "subCount": 59400,
+      "ratio": 771.7727272727273,
+      "viewsPerHour": 2337,
       "hiddenSubs": false
     },
     {
@@ -1618,27 +1714,11 @@
       "channelTitle": "백년가족 드라마",
       "channelId": "UC_RtaboHSI49lTnvbZ-Gvhg",
       "publishedAt": "2026-12-03T11:00:23Z",
-      "viewCount": 71268,
+      "viewCount": 71404,
       "durationSec": 175,
-      "subCount": 9260,
-      "ratio": 769.6328293736501,
-      "viewsPerHour": 489,
-      "hiddenSubs": false
-    },
-    {
-      "id": {
-        "videoId": "mk9bUAp9ANw"
-      },
-      "title": "아빠와 아들이 결혼식장에서 엄마에게 소리친 이유",
-      "thumbnail": "https://i.ytimg.com/vi/mk9bUAp9ANw/mqdefault.jpg",
-      "channelTitle": "건넌방 사연",
-      "channelId": "UCm80i2dxnolHEX4rJBXljwQ",
-      "publishedAt": "2026-11-26T08:00:21Z",
-      "viewCount": 465324,
-      "durationSec": 149,
-      "subCount": 61300,
-      "ratio": 759.0929853181077,
-      "viewsPerHour": 1469,
+      "subCount": 9440,
+      "ratio": 756.3983050847457,
+      "viewsPerHour": 443,
       "hiddenSubs": false
     },
     {
@@ -1650,11 +1730,27 @@
       "channelTitle": "사연배달부",
       "channelId": "UCV6BsajGJ_uIy5NNH_j8cLA",
       "publishedAt": "2026-11-22T00:00:29Z",
-      "viewCount": 52629,
+      "viewCount": 52633,
       "durationSec": 179,
-      "subCount": 6960,
-      "ratio": 756.1637931034483,
-      "viewsPerHour": 125,
+      "subCount": 6970,
+      "ratio": 755.1362984218077,
+      "viewsPerHour": 121,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "mk9bUAp9ANw"
+      },
+      "title": "아빠와 아들이 결혼식장에서 엄마에게 소리친 이유",
+      "thumbnail": "https://i.ytimg.com/vi/mk9bUAp9ANw/mqdefault.jpg",
+      "channelTitle": "건넌방 사연",
+      "channelId": "UCm80i2dxnolHEX4rJBXljwQ",
+      "publishedAt": "2026-11-26T08:00:21Z",
+      "viewCount": 466768,
+      "durationSec": 149,
+      "subCount": 62000,
+      "ratio": 752.8516129032258,
+      "viewsPerHour": 1405,
       "hiddenSubs": false
     },
     {
@@ -1666,11 +1762,11 @@
       "channelTitle": "백년가족 드라마",
       "channelId": "UC_RtaboHSI49lTnvbZ-Gvhg",
       "publishedAt": "2026-12-02T11:00:04Z",
-      "viewCount": 66857,
+      "viewCount": 66947,
       "durationSec": 148,
-      "subCount": 9260,
-      "ratio": 721.9978401727861,
-      "viewsPerHour": 394,
+      "subCount": 9440,
+      "ratio": 709.1843220338983,
+      "viewsPerHour": 362,
       "hiddenSubs": false
     },
     {
@@ -1682,27 +1778,11 @@
       "channelTitle": "인생사연한자락",
       "channelId": "UCE2icl9n8Xo_lY2UcaF3yVA",
       "publishedAt": "2026-11-22T08:00:01Z",
-      "viewCount": 415285,
+      "viewCount": 416626,
       "durationSec": 177,
-      "subCount": 58900,
-      "ratio": 705.0679117147708,
-      "viewsPerHour": 1006,
-      "hiddenSubs": false
-    },
-    {
-      "id": {
-        "videoId": "ZTos7bbVrrY"
-      },
-      "title": "\"동서가 한 게 뭐 있어\" 늦게 온 며느리 타박하던 형님이 백설기 보고 오열한 이유 #시니어사연 #감동사연 #반전",
-      "thumbnail": "https://i.ytimg.com/vi/ZTos7bbVrrY/mqdefault.jpg",
-      "channelTitle": "은빛펀치",
-      "channelId": "UCU8Zq8p1E5Gy3Q-nU3bYMvw",
-      "publishedAt": "2026-11-24T22:15:13Z",
-      "viewCount": 126826,
-      "durationSec": 88,
-      "subCount": 19300,
-      "ratio": 657.1295336787565,
-      "viewsPerHour": 362,
+      "subCount": 59400,
+      "ratio": 701.3905723905724,
+      "viewsPerHour": 973,
       "hiddenSubs": false
     },
     {
@@ -1714,43 +1794,27 @@
       "channelTitle": "훈작가의 숏드라마",
       "channelId": "UCqttFyZf9qFyrtujfWtbgig",
       "publishedAt": "2026-11-20T07:00:22Z",
-      "viewCount": 1988412,
+      "viewCount": 2000140,
       "durationSec": 161,
       "subCount": 303000,
-      "ratio": 656.2415841584159,
-      "viewsPerHour": 4306,
+      "ratio": 660.112211221122,
+      "viewsPerHour": 4192,
       "hiddenSubs": false
     },
     {
       "id": {
-        "videoId": "QSDc4jqYVYs"
+        "videoId": "ZTos7bbVrrY"
       },
-      "title": "어머니가 막내 며느리만 챙겨주는 이유",
-      "thumbnail": "https://i.ytimg.com/vi/QSDc4jqYVYs/mqdefault.jpg",
-      "channelTitle": "건넌방 사연",
-      "channelId": "UCm80i2dxnolHEX4rJBXljwQ",
-      "publishedAt": "2026-11-30T01:00:37Z",
-      "viewCount": 399649,
-      "durationSec": 169,
-      "subCount": 61300,
-      "ratio": 651.9559543230016,
-      "viewsPerHour": 1754,
-      "hiddenSubs": false
-    },
-    {
-      "id": {
-        "videoId": "6HXcmVRwLXM"
-      },
-      "title": "딸네 칼국수집 7년을 도왔는데 사위 한마디에 고무장갑을 벗어던졌습니다",
-      "thumbnail": "https://i.ytimg.com/vi/6HXcmVRwLXM/mqdefault.jpg",
-      "channelTitle": "황혼의기억",
-      "channelId": "UCgA7AJ59Mo0wk3o_RZwnCWQ",
-      "publishedAt": "2026-11-18T21:30:34Z",
-      "viewCount": 85642,
-      "durationSec": 173,
-      "subCount": 13200,
-      "ratio": 648.8030303030304,
-      "viewsPerHour": 173,
+      "title": "\"동서가 한 게 뭐 있어\" 늦게 온 며느리 타박하던 형님이 백설기 보고 오열한 이유 #시니어사연 #감동사연 #반전",
+      "thumbnail": "https://i.ytimg.com/vi/ZTos7bbVrrY/mqdefault.jpg",
+      "channelTitle": "은빛펀치",
+      "channelId": "UCU8Zq8p1E5Gy3Q-nU3bYMvw",
+      "publishedAt": "2026-11-24T22:15:13Z",
+      "viewCount": 126864,
+      "durationSec": 88,
+      "subCount": 19400,
+      "ratio": 653.9381443298969,
+      "viewsPerHour": 347,
       "hiddenSubs": false
     },
     {
@@ -1762,11 +1826,43 @@
       "channelTitle": "인생은드라마",
       "channelId": "UCc9V-S_rLPLeoRoJAhL16Xg",
       "publishedAt": "2026-12-03T09:30:02Z",
-      "viewCount": 584293,
+      "viewCount": 587722,
       "durationSec": 146,
-      "subCount": 90600,
-      "ratio": 644.9150110375275,
-      "viewsPerHour": 3967,
+      "subCount": 91000,
+      "ratio": 645.8483516483517,
+      "viewsPerHour": 3613,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "QSDc4jqYVYs"
+      },
+      "title": "어머니가 막내 며느리만 챙겨주는 이유",
+      "thumbnail": "https://i.ytimg.com/vi/QSDc4jqYVYs/mqdefault.jpg",
+      "channelTitle": "건넌방 사연",
+      "channelId": "UCm80i2dxnolHEX4rJBXljwQ",
+      "publishedAt": "2026-11-30T01:00:37Z",
+      "viewCount": 399879,
+      "durationSec": 169,
+      "subCount": 62000,
+      "ratio": 644.9661290322581,
+      "viewsPerHour": 1644,
+      "hiddenSubs": false
+    },
+    {
+      "id": {
+        "videoId": "T2GJ3-oFv0Q"
+      },
+      "title": "[반전사연] 😱 돌잔치에서 친자확인서 내민 시어머니… 결과는 예상 밖이었다",
+      "thumbnail": "https://i.ytimg.com/vi/T2GJ3-oFv0Q/mqdefault.jpg",
+      "channelTitle": "말해도 될까요?",
+      "channelId": "UC4r61uDVZ27pdplUdlbBXrg",
+      "publishedAt": "2026-12-07T22:00:23Z",
+      "viewCount": 164913,
+      "durationSec": 115,
+      "subCount": 28000,
+      "ratio": 588.975,
+      "viewsPerHour": 3045,
       "hiddenSubs": false
     },
     {
@@ -1778,11 +1874,11 @@
       "channelTitle": "토닥투닥life",
       "channelId": "UCfwarENKMj_v9ZdqoF2U3pQ",
       "publishedAt": "2026-11-27T08:15:08Z",
-      "viewCount": 145351,
+      "viewCount": 145703,
       "durationSec": 173,
-      "subCount": 24900,
-      "ratio": 583.7389558232932,
-      "viewsPerHour": 497,
+      "subCount": 25000,
+      "ratio": 582.812,
+      "viewsPerHour": 473,
       "hiddenSubs": false
     },
     {
@@ -1794,11 +1890,11 @@
       "channelTitle": "이웃집드라마",
       "channelId": "UCDPC8vnkz0y-6DvaGze3LIg",
       "publishedAt": "2026-11-27T02:45:10Z",
-      "viewCount": 390416,
+      "viewCount": 393382,
       "durationSec": 78,
       "subCount": 69200,
-      "ratio": 564.1849710982659,
-      "viewsPerHour": 1310,
+      "ratio": 568.471098265896,
+      "viewsPerHour": 1255,
       "hiddenSubs": false
     },
     {
@@ -1810,11 +1906,11 @@
       "channelTitle": "스토리 한바다",
       "channelId": "UC961n8kvBRba6MiQ7X11x5w",
       "publishedAt": "2026-11-19T21:30:06Z",
-      "viewCount": 109397,
+      "viewCount": 109405,
       "durationSec": 123,
-      "subCount": 20000,
-      "ratio": 546.985,
-      "viewsPerHour": 232,
+      "subCount": 20100,
+      "ratio": 544.3034825870647,
+      "viewsPerHour": 225,
       "hiddenSubs": false
     },
     {
@@ -1826,11 +1922,11 @@
       "channelTitle": "마음우체국",
       "channelId": "UCz76CRItruM2qkMlUWAqiAw",
       "publishedAt": "2026-12-01T22:00:06Z",
-      "viewCount": 326352,
+      "viewCount": 326492,
       "durationSec": 166,
-      "subCount": 70100,
-      "ratio": 465.5520684736091,
-      "viewsPerHour": 1785,
+      "subCount": 70200,
+      "ratio": 465.08831908831905,
+      "viewsPerHour": 1648,
       "hiddenSubs": false
     },
     {
@@ -1842,11 +1938,11 @@
       "channelTitle": "현인의 지혜창고",
       "channelId": "UCkkxF6OO5r1QstZO4T_MsWA",
       "publishedAt": "2026-12-01T01:10:20Z",
-      "viewCount": 111795,
+      "viewCount": 112254,
       "durationSec": 93,
       "subCount": 24200,
-      "ratio": 461.96280991735534,
-      "viewsPerHour": 549,
+      "ratio": 463.8595041322314,
+      "viewsPerHour": 513,
       "hiddenSubs": false
     },
     {
@@ -1858,11 +1954,11 @@
       "channelTitle": "Eric Clark",
       "channelId": "UCyRKFNHqPvy7gnudlpH5WSQ",
       "publishedAt": "2026-11-24T03:33:38Z",
-      "viewCount": 11877,
+      "viewCount": 11885,
       "durationSec": 64,
-      "subCount": 2690,
-      "ratio": 441.52416356877325,
-      "viewsPerHour": 32,
+      "subCount": 2720,
+      "ratio": 436.9485294117647,
+      "viewsPerHour": 31,
       "hiddenSubs": false
     },
     {
@@ -1874,11 +1970,11 @@
       "channelTitle": "훈작가의 숏드라마",
       "channelId": "UCqttFyZf9qFyrtujfWtbgig",
       "publishedAt": "2026-11-22T05:00:10Z",
-      "viewCount": 1285551,
+      "viewCount": 1287067,
       "durationSec": 171,
       "subCount": 303000,
-      "ratio": 424.2742574257425,
-      "viewsPerHour": 3092,
+      "ratio": 424.7745874587458,
+      "viewsPerHour": 2985,
       "hiddenSubs": false
     },
     {
@@ -1890,11 +1986,11 @@
       "channelTitle": "마음속 인생사연",
       "channelId": "UCcoG9VIgnbEiCf5LQnc8dSg",
       "publishedAt": "2026-11-26T01:00:33Z",
-      "viewCount": 349773,
+      "viewCount": 350588,
       "durationSec": 170,
-      "subCount": 93600,
-      "ratio": 373.6891025641026,
-      "viewsPerHour": 1080,
+      "subCount": 94100,
+      "ratio": 372.56960680127526,
+      "viewsPerHour": 1034,
       "hiddenSubs": false
     },
     {
@@ -1906,11 +2002,11 @@
       "channelTitle": "Dahai Relin",
       "channelId": "UCxtEDdT4ccDYlj30-Sa5Axw",
       "publishedAt": "2026-12-01T11:33:51Z",
-      "viewCount": 107329,
+      "viewCount": 107455,
       "durationSec": 179,
-      "subCount": 30600,
-      "ratio": 350.7483660130719,
-      "viewsPerHour": 555,
+      "subCount": 30700,
+      "ratio": 350.01628664495115,
+      "viewsPerHour": 515,
       "hiddenSubs": false
     },
     {
@@ -1922,11 +2018,11 @@
       "channelTitle": "악연의 끝",
       "channelId": "UC75kuJmIE-UMbDtweSYIuRg",
       "publishedAt": "2026-11-19T20:00:00Z",
-      "viewCount": 508589,
+      "viewCount": 508617,
       "durationSec": 166,
       "subCount": 147000,
-      "ratio": 345.97891156462583,
-      "viewsPerHour": 1076,
+      "ratio": 345.9979591836735,
+      "viewsPerHour": 1042,
       "hiddenSubs": false
     },
     {
@@ -1938,11 +2034,11 @@
       "channelTitle": "인생은 찰나의순간",
       "channelId": "UC21knWXkJDeDI2HqMZ-9G9Q",
       "publishedAt": "2026-11-20T23:00:16Z",
-      "viewCount": 122645,
+      "viewCount": 122969,
       "durationSec": 70,
       "subCount": 37600,
-      "ratio": 326.1835106382979,
-      "viewsPerHour": 275,
+      "ratio": 327.04521276595744,
+      "viewsPerHour": 267,
       "hiddenSubs": false
     },
     {
@@ -1954,11 +2050,11 @@
       "channelTitle": "Otoshi",
       "channelId": "UC7EpdpUTMa70wMiJNIny6JQ",
       "publishedAt": "2026-11-20T09:47:44Z",
-      "viewCount": 205384,
+      "viewCount": 205519,
       "durationSec": 178,
-      "subCount": 66900,
-      "ratio": 307.00149476831086,
-      "viewsPerHour": 447,
+      "subCount": 67000,
+      "ratio": 306.744776119403,
+      "viewsPerHour": 433,
       "hiddenSubs": false
     }
   ]
